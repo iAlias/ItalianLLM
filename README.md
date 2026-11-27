@@ -7,6 +7,8 @@
 [![License](https://img.shields.io/badge/license-Apache%202.0-green)](LICENSE)
 [![Code style](https://img.shields.io/badge/code%20style-black-000000)](https://github.com/psf/black)
 
+[![Buy me a coffee](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
+
 🇮🇹 [Leggi in italiano](README.it.md)
 
 An end-to-end pipeline that takes an open **Qwen ~9B** base model and turns it into
